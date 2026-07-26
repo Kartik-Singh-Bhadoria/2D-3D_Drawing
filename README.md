@@ -77,7 +77,8 @@ Plan2Space/
 - GLTF/OBJ export
 - Multi-floor support
 - Dimension extraction
-- Material assignment
+- Material assignment.
+  
 }
 
 ---
