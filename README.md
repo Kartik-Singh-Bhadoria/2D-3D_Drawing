@@ -16,7 +16,7 @@ Users can upload a floor plan image, and the backend processes the image using c
 - 🎮 Camera controls (Rotate, Pan, Zoom)
 - ⚡ FastAPI backend
 - ⚛️ React + Vite frontend
-- 🎨 Modern UI with Tailwind CSS
+- 🎨 Modern UI with Tailwind CSS.
 
 ---
 
@@ -77,7 +77,8 @@ Plan2Space/
 - GLTF/OBJ export
 - Multi-floor support
 - Dimension extraction
-- Material assignment
+- Material assignment.
+  
 }
 
 ---
